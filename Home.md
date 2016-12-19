@@ -1,4 +1,5 @@
 **Welcome to the Lua-.net wiki!**
+
 **Api metods :**
 
   string GetFreeMemory()   return string data of FreeMemory
