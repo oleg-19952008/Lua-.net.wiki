@@ -1,6 +1,7 @@
 **Welcome to the Lua-.net wiki!**
 **Api metods :**
-        string GetFreeMemory()   return string data of FreeMemory
+
+  string GetFreeMemory()   return string data of FreeMemory
   
   void Memory()  Run new thread for monitoring usable RAM
 		  
